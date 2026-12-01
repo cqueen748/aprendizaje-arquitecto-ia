@@ -65,7 +65,8 @@ Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta p
 - Ruta inexistente: mostró "La carpeta no existe o no es una carpeta".
 - Evaluación: los tres casos probados en Windows dieron el resultado esperado. También existen pruebas previas satisfactorias en Mac.
 - Evidencia: comandos y salidas compartidos por Carlos; no se realizó inspección directa del equipo.
-- Duración de esta sesión: pendiente de registrar.
+- Horario: 30 nov 2026, de 8:00 p. m. a 9:20 p. m. (America/Bogota).
+- Tiempo transcurrido: 1 h 20 min (80 minutos). Inicio respaldado por captura y cierre informado por Carlos; pausas no registradas.
 
 ## Respaldo y sincronización
 - 53fba07: incorporación de cuatro scripts de práctica.
