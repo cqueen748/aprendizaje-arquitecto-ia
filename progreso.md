@@ -3,7 +3,7 @@
 Mes actual: 1
 Semana del mes: 1 (cierre original: 8 nov 2026; evaluación formal pendiente al 27 nov 2026)
 Entregable del mes: script que inventaría PDFs → SQLite, en GitHub
-Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta por argumento, lista nombres y tamaños en bytes y cuenta PDFs. Probado en Mac; prueba de v1 en Windows pendiente. SQLite pendiente.
+Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta por argumento, lista nombres y tamaños en bytes y cuenta PDFs. Probado en Mac y Windows con las muestras y casos registrados. SQLite pendiente.
 
 ## Avances y evidencias
 - Alcance del inventario v0: recorrer una carpeta y sus subcarpetas, seleccionar PDFs, imprimir nombre y tamaño en bytes y contar los PDFs encontrados. Sin hash ni SQLite en este ejercicio.
@@ -30,7 +30,7 @@ Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta p
 - Evidencia de comprensión: Carlos distinguió una lista de un elemento en posición 0, identificó sys.argv[1] cuando hay dos elementos y explicó los dos controles.
 - Incidencia: se ejecutó una versión anterior del archivo; se comprobó el contenido guardado mediante cat -n y se repitió la prueba.
 - Evaluación: tres casos básicos comprobados mediante las salidas compartidas. Retención sin pistas pendiente de comprobar en otra sesión.
-- Duración real: pendiente de informar por Carlos.
+- Tiempo: incluido en la sesión continua del 26–27 nov; consultar el apartado de tiempo. No sumar una duración adicional.
 - Alcance: práctica separada; la recepción de argumentos todavía no está integrada en inventario_v0.py.
 
 ## Sesión del 27 nov 2026 · Inventario v1 en Mac
@@ -46,8 +46,26 @@ Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta p
 - Dificultad detectada: inicialmente propuso modificar la línea del código para cambiar de carpeta.
 - Refuerzo: ejecución del mismo script con dos rutas diferentes, sin modificar el código.
 - Evidencia de comprensión guiada: identificó "datos/expediente_prueba" como argumento para volver a contar los tres PDFs.
-- Evaluación: cuatro casos observados con resultados esperados en Mac. Retención sin pistas y ejecución de v1 en Windows pendientes.
-- Duración real: pendiente de informar por Carlos.
+- Evaluación: cuatro casos observados con resultados esperados en Mac. Retención sin pistas pendiente. Prueba posterior en Windows registrada el 30 nov.
+- Tiempo: incluido en la sesión continua del 26–27 nov; consultar el apartado de tiempo. No sumar una duración adicional.
+
+## Tiempo de la sesión continua del 26–27 nov 2026
+- Inicio: 26 nov, 10:12 p. m.; respaldado por la captura compartida por Carlos.
+- Corte: 27 nov, 12:48 a. m.; hora informada por Carlos.
+- Tiempo transcurrido: 2 h 36 min (156 minutos), registrado una sola vez para los dos apartados anteriores.
+- Tiempo efectivo de estudio: pendiente de confirmar si hubo pausas.
+- No representa el total acumulado de la semana.
+
+## Sesión del 30 nov 2026 · Sincronización y pruebas en Windows
+- Copia local anterior conservada como practica_argumentos_windows_respaldo.py.
+- Repositorio de Windows actualizado de c6c8077 a 4b1e7f1 mediante fast-forward.
+- Inventario v1 ejecutado sin modificar el código recibido del Mac.
+- Carpeta válida: la salida compartida mostró nombres, tamaños y total de 12 PDFs; se recibió un fragmento del listado.
+- Sin argumento: mostró "Debes Indicar Una Carpeta Como argumento".
+- Ruta inexistente: mostró "La carpeta no existe o no es una carpeta".
+- Evaluación: los tres casos probados en Windows dieron el resultado esperado. También existen pruebas previas satisfactorias en Mac.
+- Evidencia: comandos y salidas compartidos por Carlos; no se realizó inspección directa del equipo.
+- Duración de esta sesión: pendiente de registrar.
 
 ## Respaldo y sincronización
 - 53fba07: incorporación de cuatro scripts de práctica.
@@ -56,7 +74,8 @@ Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta p
 - c6c8077: contador de PDFs enviado a GitHub.
 - Mac actualizado desde 7b39be6 hasta c6c8077 mediante fast-forward.
 - 8655128: practica_argumentos.py guardado en el Mac y enviado a GitHub.
-- Sincronización de Windows con 51af72c y prueba de inventario_v1.py: pendientes.
+- 4b1e7f1: registro de pruebas de v1 en Mac respaldado en GitHub e incorporado en Windows.
+- Pruebas de inventario_v1.py en Windows realizadas el 30 nov; resultados registrados arriba.
 - f07fd90: registro de la práctica de argumentos y evidencias enviado a GitHub.
 - 51af72c: inventario_v1.py enviado a GitHub.
 
@@ -77,7 +96,6 @@ Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta p
 ## Próxima sesión
 - Recuperar sin pistas la diferencia entre cantidad de elementos, posiciones y argumentos.
 - Comprobar sin pistas cómo seleccionar otra carpeta mediante el argumento de ejecución.
-- Probar inventario_v1.py en Windows después de sincronizar el repositorio.
 - Registrar horas reales y completar la evaluación formal pendiente.
 - Conciliar NOTAS.md, PLAN.md y las referencias a los ADR.
-- Sincronizar Windows antes de retomar allí.
+
