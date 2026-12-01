@@ -93,6 +93,12 @@ Estado del entregable: en desarrollo. Inventario v1 recibe y valida la carpeta p
 ## Ingresos ligados al plan
 - Sin información registrada.
  
+ ## Evaluación semana 23–29 nov 2026
+- Sesión de práctica acompañada: 2 h 36 min transcurridas (26-nov 22:12 a 27-nov 00:48). Tiempo efectivo pendiente de confirmar pausas. Es la misma sesión registrada anteriormente; no sumar dos veces.
+- Estudio de Hello-Python, Brais Moure: realizado según Carlos, todavía sin registro detallado. Pendientes: fechas, lecciones, duración y evidencia.
+- Carga total realizada en la semana: pendiente de determinar hasta completar los registros de estudio y práctica.
+- Evaluación formal de aprendizaje: pendiente.
+
 ## Próxima sesión
 - Recuperar sin pistas la diferencia entre cantidad de elementos, posiciones y argumentos.
 - Comprobar sin pistas cómo seleccionar otra carpeta mediante el argumento de ejecución.
